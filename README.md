@@ -1,4 +1,5 @@
-# FTBA
+# Customer Segmentation & Service Tier Optimization Dashboard
+
 
 A Streamlit decision-support dashboard for exploring customer segmentation and choosing an appropriate number of service tiers. The app uses precomputed hierarchical-clustering results for 440 wholesale customers and demonstrates the tradeoff between tailoring value and the cost of operating more tiers.
 
